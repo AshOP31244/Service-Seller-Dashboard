@@ -1,0 +1,219 @@
+.job-history-view-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.job-history-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.job-history-header h1 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-right: 20px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  background-color: #f3f4f6;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.back-button:hover {
+  background-color: #e5e7eb;
+}
+
+.job-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.job-history-item {
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.job-history-item:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.job-history-item.expanded {
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.job-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-left: 4px solid #4f46e5;
+}
+
+.job-info {
+  flex: 1;
+}
+
+.job-title {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.job-client, .job-date {
+  margin: 2px 0;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.job-price {
+  font-size: 18px;
+  font-weight: 600;
+  color: #4f46e5;
+}
+
+.job-details-expanded {
+  padding: 0 20px 16px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.job-description, .job-review {
+  margin-top: 16px;
+}
+
+.job-description h4, .job-review h4 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.job-description p {
+  margin: 0;
+  line-height: 1.5;
+  color: #4b5563;
+}
+
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+
+.star-filled {
+  color: #f59e0b;
+}
+
+.star-empty {
+  color: #d1d5db;
+}
+
+.rating-number {
+  margin-left: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.review-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.review-details p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.review-comment {
+  margin-top: 12px;
+  padding: 12px;
+  background-color: #f9fafb;
+  border-radius: 4px;
+  font-style: italic;
+}
+
+.review-comment p {
+  margin: 0;
+  color: #4b5563;
+}
+
+.review-date {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.job-details-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.no-review, .no-jobs-message {
+  padding: 12px;
+  background-color: #f3f4f6;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.loading-spinner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  font-size: 16px;
+  color: #6b7280;
+}
+
+.error-message {
+  padding: 16px;
+  background-color: #fee2e2;
+  border-radius: 4px;
+  color: #ef4444;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.review-success-message {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  background-color: #10b981;
+  color: white;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.3s ease-out, fadeOut 0.3s ease-in 2.7s forwards;
+  z-index: 100;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}

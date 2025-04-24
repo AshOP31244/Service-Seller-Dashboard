@@ -1,0 +1,51 @@
+.dashboard-container {
+  @apply relative min-h-screen w-full overflow-hidden;
+}
+
+.parallax-background {
+  @apply absolute inset-0 z-0;
+}
+
+.gradient-overlay {
+  @apply absolute inset-0 bg-gradient-to-b from-black/50 to-black/70;
+}
+
+.logout-btn {
+  @apply fixed top-4 right-4 flex items-center gap-2 rounded-lg bg-red-500 px-4 py-2 text-white shadow-lg transition-all;
+}
+
+.dashboard-content {
+  @apply relative z-10 mx-auto max-w-7xl px-4 py-16;
+}
+
+.dashboard-title {
+  @apply mb-12 flex items-center justify-center gap-3 text-4xl font-bold text-white;
+}
+
+.shield-icon {
+  @apply h-8 w-8;
+}
+
+.features-grid {
+  @apply grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4;
+}
+
+.feature-card {
+  @apply relative overflow-hidden rounded-xl bg-white/10 p-6 backdrop-blur-lg transition-all;
+}
+
+.feature-image {
+  @apply mb-4 h-16 w-16 object-contain;
+}
+
+.feature-content h2 {
+  @apply mb-2 text-xl font-semibold;
+}
+
+.feature-content p {
+  @apply text-gray-200;
+}
+
+.hover-indicator {
+  @apply absolute bottom-0 left-0 h-1 bg-current opacity-50;
+}
